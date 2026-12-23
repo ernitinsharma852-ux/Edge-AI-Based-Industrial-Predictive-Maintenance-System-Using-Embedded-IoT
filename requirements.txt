@@ -1,0 +1,8 @@
+adafruit-blinka
+adafruit-circuitpython-ads1x15
+gpiozero
+joblib
+luma.oled
+pandas
+requests
+scikit-learn
