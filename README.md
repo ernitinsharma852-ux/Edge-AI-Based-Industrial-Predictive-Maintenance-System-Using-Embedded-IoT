@@ -24,6 +24,8 @@ and can optionally be sent to ThingSpeak.
 | L298N motor driver | IN1 on BCM GPIO 23 and IN2 on BCM GPIO 24 |
 | DC motor and suitable external supply | Motor under observation |
 | SH1106 OLED | I2C bus 1, address `0x3C` |
+| Moon Switch | Power supply for the 12V DC motor setup |
+
 
 The ADS1115 and OLED share the I2C bus; use the correct ADS1115 address and
 confirm it does not conflict with other devices. The program preserves the
