@@ -153,7 +153,7 @@ requirements.txt
 
 ![Raspberry Pi and sensor hardware setup](<hardware-images/Complete edge ai project.jpeg>)
 
-### OLED output examples
+### OLED output 
 
 ![OLED normal, warning, and fault outputs](<hardware-images/Oled Output.png>)
 
